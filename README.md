@@ -255,6 +255,7 @@ See [Helpful Tools & Utilities](#helpful-tools-&-utilities) section for tools to
 
 > Tools that help marketers write better content and run better campaigns.
 
+- <img src="https://cdn.simpleicons.org/python/3776AB" height="14"/> [Apex Platform Genome Radar](https://github.com/pjrpjr/apex-platform-genome-radar) - Zero-dependency Python stdlib MCP server & Base Mainnet x402 API tracking Top 116 Agent-Native platforms & YC25/26 standouts (`1,286+` S/A/B launches, X viral launch hooks, live `dissect`, monotonic `diff_feed`).
 - <img src="https://cdn.simpleicons.org/analytics/4285F4" height="14"/> [Agent Mindshare](https://agentmindshare.com) - Track and monitor AI agent mindshare across platforms - measure brand visibility in AI conversations.
 - <img src="https://openstrategypartners.com/fileadmin/Bilder/logo/OSP_logo_colors_green1.png" height="14"/> [Open Strategy Partners Marketing Tools](https://github.com/open-strategy-partners/osp_marketing_tools)<sup><sup>⭐</sup></sup> - a standardized editing code system, writing guidelines, web metadata generator, and product communication framework.
 - <img src="https://cdn.simpleicons.org/fathom/9187FF" height="14"/> [Fathom Analytics](https://github.com/mackenly/mcp-fathom-analytics) - Access Fathom Analytics data and reports about your sites
